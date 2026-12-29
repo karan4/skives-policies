@@ -1,8 +1,42 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BrainBolt privacy policy</title><style>body{margin:0;background:white;color:#1a2432;font:106%/1.65 system-ui,sans-serif;border-top:6px solid #00634c}main{max-width:44em;padding:clamp(1.25rem,5vw,4rem);margin:auto;overflow-wrap:anywhere}h1,h2{line-height:1.2;letter-spacing:-.024em;margin:0}h1{font-size:clamp(1.85rem,5vw,2.65rem)}h2{font-size:1.28rem;margin-top:1.8em;color:#00634c}p{margin:.55rem 0}header{border-bottom:1px solid #c9d3da;padding-bottom:1em}header p{color:#465565;font-size:.93em}a{color:#00634c;text-underline-offset:3px}a:focus-visible{outline:3px solid currentColor}@media print{h2{break-after:avoid}section{break-inside:avoid}}</style></head><body><main><header><h1>BrainBolt privacy policy</h1><p>Karan Shukla · Skives Team · December 2026</p></header>
-<section><h2>Overview</h2><p>BrainBolt is an offline-first brain training and learning app for children and families. It does not require an account, login or cloud profile, and we do not collect, store or sell personal information.</p></section>
-<section><h2>Local storage</h2><p>Learning progress, streaks, scores and subscription status are stored locally on your device. Uninstalling the app or clearing app storage deletes this local data.</p></section>
-<section><h2>Child-safe advertising</h2><p>The free version displays non-personalized banner ads on non-gameplay screens through Google Mobile Ads (AdMob), configured for child-directed treatment, under-age-of-consent handling, General (G) content rating and non-personalized ads only, with the Android Advertising ID permission removed. Google Mobile Ads may process limited technical data such as IP address, app interactions and crash/performance diagnostics strictly to serve, measure and protect non-personalized ads. Google’s privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p></section>
-<section><h2>Google Play family subscriptions</h2><p>Optional monthly and yearly family subscriptions are available behind a parent gate and processed by Google Play. Subscription status is verified with Google Play and cached locally so offline learning stays ad-free. We do not receive your payment details.</p></section>
-<section><h2>Children’s privacy</h2><p>BrainBolt follows Google Play’s Families Policy and COPPA principles. We do not knowingly collect personal data from children. External links and subscriptions are protected by a parent gate.</p></section>
+<section>
+<h2>Overview</h2>
+<p>BrainBolt is a learning app for children and families. You can practise without an account. Google Play versions through 1.2.0 save learning progress on the device. The cloud and competition sections below apply only if your version offers <strong>Cloud save &amp; friends</strong> and a parent turns it on for a player. We do not sell personal information.</p>
+</section>
+<section>
+<h2>Learning on this device</h2>
+<p>BrainBolt stores a player’s name, avatar, grade, subjects, progress, scores, streaks, rewards and settings on the device. Bolt uses recent answers, hints, repeated mistakes and how long solutions were visible to suggest practice and celebrate progress. This coaching runs on the device.</p>
+</section>
+<section>
+<h2>Optional cloud saves</h2>
+<p>When a parent turns on cloud saves, BrainBolt uses Cloudflare Workers and D1 to store and restore progress. The app encrypts progress on the device before uploading it, including learning history, saved practice questions and rewards. The player’s local name and avatar stay on the device.</p>
+<p>Keep the private recovery key safe. Anyone who has it can restore or delete the save. A linked device stores a protected key. BrainBolt sends a separate login credential over HTTPS and stores a verification hash, save time and version number on the server. The recovery key stays with you.</p>
+<p>Cloudflare processes connection information, including the IP address, to deliver and protect the service and limit repeated requests. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a></p>
+</section>
+<section>
+<h2>Friends and class competitions</h2>
+<p>Separately from the encrypted save, the service stores a random player ID, generated nickname, grade, invite code, friend requests and connections, optional class membership, most recent competition answers, round date and weekly points. These let us manage private invitations, assign the same round to each grade, score it once and show standings.</p>
+<p>When families exchange a friend request, their apps receive each other’s generated nicknames and random player IDs. Accepted friends and members of a joined class can also see each other’s weekly points. A class is specific to a grade. Parents can reset the invite code, decline requests, remove friends and leave a class in <strong>Me → Cloud save &amp; friends</strong>. Share private codes only with people you know.</p>
+</section>
+<section id="delete">
+<h2>Deleting a BrainBolt account and data</h2>
+<p>To stop backups on one device, choose <strong>Me → Cloud save &amp; friends → Disconnect device</strong>. The cloud account remains available until you delete it.</p>
+<p>To delete the account, choose <strong>Me → Cloud save &amp; friends → Delete cloud account</strong> and confirm. If you uninstalled BrainBolt, you can <a href="mailto:skivesteam+brainbolt@gmail.com?subject=BrainBolt%20account%20deletion">request help with account deletion</a>. Keep the recovery key private, including when you contact support.</p>
+<p>Deletion immediately removes the account, encrypted save, league results, friend requests, connections and class membership from the live service. Cloudflare database recovery copies expire within 7 days on the free plan or 30 days on the paid plan.</p>
+<p>To remove local progress, disconnect or delete any cloud account, then select <strong>Me → Delete this player</strong>. Uninstalling the app or clearing app storage deletes all local profiles. Manage or cancel subscriptions separately through Google Play.</p>
+</section>
+<section>
+<h2>Child-safe advertising</h2>
+<p>The free version displays non-personalized banner ads on selected menu screens through Google Mobile Ads (AdMob). BrainBolt enables child-directed treatment, under-age-of-consent handling and the General (G) content rating, and removes the Android Advertising ID permission.</p>
+<p>Google Mobile Ads may collect and share the IP address (which can indicate approximate location), app and ad interactions, crash and performance diagnostics, and device or app identifiers such as the app set ID to deliver ads, measure performance and prevent fraud. <a href="https://policies.google.com/privacy">Google privacy policy</a></p>
+</section>
+<section>
+<h2>Google Play subscriptions</h2>
+<p>Optional monthly and yearly subscriptions for a selected grade are available behind a parent gate. BrainBolt sends Google Play the selected plan and grade code. Google Play processes payments. BrainBolt checks purchase status with Google Play and saves the grade and subscription status locally for offline use. We do not receive your payment details.</p>
+</section>
+<section>
+<h2>Children’s privacy and family controls</h2>
+<p>Parents manage online features, purchases and external links through the parent gate. A parent can review or remove a child’s data using the controls above or contact us for help. Please keep recovery keys and invite codes private.</p>
+</section>
 <section><h2>Contact</h2><p>For privacy questions or support, email <a href="mailto:skivesteam+brainbolt@gmail.com">skivesteam+brainbolt@gmail.com</a>.</p></section></main></body></html>
